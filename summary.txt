@@ -1,0 +1,7 @@
+N=1000000
+exceed_count=3706
+first_exceed=2431
+opt_j_1=996293
+opt_j_3=2031
+opt_j_4=1387
+opt_j_5=288
